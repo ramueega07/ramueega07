@@ -1,16 +1,24 @@
-## Hi there 👋
+### Hi, I'm Rama Krishna 👋
 
-<!--
-**ramueega07/ramueega07** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Data Scientist · Voice AI & GenAI Engineer at **AIonOS (InterGlobe Enterprises)**.
 
-Here are some ideas to get you started:
+I build production AI systems end-to-end — from fine-tuning speech models to
+shipping real-time conversational agents on self-hosted infrastructure.
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+**Currently working on:**
+- 🎙️ **AIonOS STT** — fine-tuned Whisper for Hinglish (75% WER reduction)
+- 🔊 **AIonOS TTS** — streaming TTS for Indian voices with emotion tags
+- 🤖 **Conversational Voice Agent** — 700ms end-to-end latency, fully self-hosted
+- 📞 **Call Analytics Platform** — deployed for Adani Group & IndiGo
+- 🧠 **Agentic AI Assistant** — Claude + MCP + Microsoft 365 integration
+
+**Tech I work with:**
+Python · PyTorch · Hugging Face · LoRA · Whisper · Pipecat · LiveKit ·
+FastAPI · asyncio · Docker · LangChain · LangGraph · MCP · Pinecone · GCP · AWS
+
+**Publications:**
+- "Real-time Voice AI Agent using Pipecat Framework: A Comprehensive Study
+  for Travel Services" — ICISML 2026
+- Proceedings on Engineering Sciences (Dec 2025)
+
+📫 Reach me: ramueega07@gmail.com · [LinkedIn](https://linkedin.com/in/ramueega07)
